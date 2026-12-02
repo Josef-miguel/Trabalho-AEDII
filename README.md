@@ -1,3 +1,2 @@
 # Trabalho-AEDII
-Switchblade é um sistema de simulação de ataques cibernéticos desenvolvido em linguagem C. O programa cria uma rede virtual de hosts e executa três ataques controlados contra ela: força bruta (teste de senhas de um dicionário), port scanner (varredura das portas abertas de um host) e SQL Injection (envio de payloads maliciosos contra uma aplicação vulnerável simulada). Cada ataque é registrado em log, e o sistema gera um relatório final com o comportamento e a taxa de sucesso de cada tipo.
-Projeto acadêmico desenvolvido por Miguel, Matheus e Henry, para a disciplina de Linguagem C da UTFPR – Campus Santa Helena, aplicando ponteiros, alocação dinâmica, vetores, matrizes, strings, funções, estruturas homogêneas e heterogêneas, e manipulação de arquivos.
+Simulador de ataques cibernéticos em C: força bruta, port scanner e SQL Injection contra uma rede virtual.
