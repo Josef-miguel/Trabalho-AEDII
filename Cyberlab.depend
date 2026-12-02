@@ -1,0 +1,100 @@
+# depslib dependency file v1.0
+1796131433 source:d:\downloads\cyberlab\cyberlab\brute_force.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<curl/curl.h>
+	"brute_force.h"
+
+1795553092 d:\downloads\cyberlab\cyberlab\brute_force.h
+	<stdio.h>
+	<curl/curl.h>
+
+1795701720 source:d:\downloads\cyberlab\cyberlab\main.c
+	<stdio.h>
+	<string.h>
+	<locale.h>
+	"menu.h"
+
+1795527021 d:\downloads\curl-8.23.0_9-win64-mingw\curl-8.23.0_9-win64-mingw\include\curl\curl.h
+	"curlver.h"
+	"system.h"
+	<stdio.h>
+	<limits.h>
+	<sys/param.h>
+	<sys/types.h>
+	<time.h>
+	<winsock2.h>
+	<ws2tcpip.h>
+	<sys/select.h>
+	<sys/socket.h>
+	<sys/time.h>
+	"easy.h"
+	"multi.h"
+	"urlapi.h"
+	"options.h"
+	"header.h"
+	"websockets.h"
+	"mprintf.h"
+	"typecheck-gcc.h"
+
+1795527021 d:\downloads\curl-8.23.0_9-win64-mingw\curl-8.23.0_9-win64-mingw\include\curl\curlver.h
+
+1795527021 d:\downloads\curl-8.23.0_9-win64-mingw\curl-8.23.0_9-win64-mingw\include\curl\system.h
+	<ConditionalMacros.h>
+	<inttypes.h>
+	<inttypes.h>
+	<sys/types.h>
+	<sys/socket.h>
+	<sys/poll.h>
+
+1795527021 d:\downloads\curl-8.23.0_9-win64-mingw\curl-8.23.0_9-win64-mingw\include\curl\easy.h
+
+1795527021 d:\downloads\curl-8.23.0_9-win64-mingw\curl-8.23.0_9-win64-mingw\include\curl\multi.h
+	"curl.h"
+
+1795527021 d:\downloads\curl-8.23.0_9-win64-mingw\curl-8.23.0_9-win64-mingw\include\curl\urlapi.h
+	"curl.h"
+
+1795527021 d:\downloads\curl-8.23.0_9-win64-mingw\curl-8.23.0_9-win64-mingw\include\curl\options.h
+
+1795527021 d:\downloads\curl-8.23.0_9-win64-mingw\curl-8.23.0_9-win64-mingw\include\curl\header.h
+
+1795527021 d:\downloads\curl-8.23.0_9-win64-mingw\curl-8.23.0_9-win64-mingw\include\curl\websockets.h
+
+1795527021 d:\downloads\curl-8.23.0_9-win64-mingw\curl-8.23.0_9-win64-mingw\include\curl\mprintf.h
+	<stdarg.h>
+	<stdio.h>
+	"curl.h"
+
+1795527021 d:\downloads\curl-8.23.0_9-win64-mingw\curl-8.23.0_9-win64-mingw\include\curl\typecheck-gcc.h
+
+1796131562 source:d:\downloads\cyberlab\cyberlab\menu.c
+	<stdio.h>
+	"brute_force.h"
+	"sql_injection.h"
+	"port_scan.h"
+
+1795615092 d:\downloads\cyberlab\cyberlab\menu.h
+	<stdio.h>
+
+1796131576 source:d:\downloads\cyberlab\cyberlab\sql_injection.c
+	<winsock2.h>
+	"sql_injection.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1796129684 d:\downloads\cyberlab\cyberlab\sql_injection.h
+	<winsock2.h>
+	<windows.h>
+
+1796056756 d:\downloads\cyberlab\cyberlab\port_scan.h
+
+1796056773 source:d:\downloads\cyberlab\cyberlab\port_scan.c
+	<stdio.h>
+	<string.h>
+	<winsock2.h>
+	<ws2tcpip.h>
+	"port_scan.h"
+

